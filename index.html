@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Pet Status 🐾</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 170</span>
+            <h1>🐾 VIRTUAL PET STATUS</h1>
+            <p>Rawat hewan peliharaan digitalmu agar tetap bahagia dan bertenaga!</p>
+        </header>
+
+        <!-- Arena Karakter Peliharaan -->
+        <div class="pet-arena" id="pet-arena">
+            <div class="pet-avatar" id="pet-avatar">🐱</div>
+            <div class="pet-name">Mochi si Kucing</div>
+        </div>
+
+        <!-- Bar Status Meter -->
+        <div class="status-bars">
+            <div class="status-group">
+                <div class="status-label">
+                    <span>❤️ Kebahagiaan (Happiness)</span>
+                    <strong id="val-happiness">80%</strong>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill happiness" id="fill-happiness" style="width: 80%;"></div>
+                </div>
+            </div>
+
+            <div class="status-group">
+                <div class="status-label">
+                    <span>⚡ Energi (Energy)</span>
+                    <strong id="val-energy">70%</strong>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill energy" id="fill-energy" style="width: 70%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tombol Aksi Perawatan -->
+        <div class="action-grid">
+            <button type="button" class="btn-action feed" onclick="feedPet()">🍖 Beri Makan</button>
+            <button type="button" class="btn-action drink" onclick="drinkPet()">💧 Beri Minum</button>
+            <button type="button" class="btn-action play" onclick="playPet()">🎾 Ajak Main</button>
+            <button type="button" class="btn-action sleep" onclick="sleepPet()">💤 Tidur</button>
+        </div>
+
+        <!-- Status Pesan Footer -->
+        <footer class="footer-status">
+            <span id="pet-message">Mochi sedang bersantai menunggumu! ✨</span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
